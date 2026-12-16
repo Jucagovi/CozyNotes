@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+@theme {
+  --color-cozy-cream: #fdfaf2;
+  --color-cozy-paper: #f6efe1;
+  --color-cozy-sage: #d5e2cb;
+  --color-cozy-sage-soft: #e9f0e2;
+  --color-cozy-sage-dark: #9db88b;
+  --color-cozy-forest: #2c483d;
+  --color-cozy-pink: #f6c8cc;
+  --color-cozy-pink-soft: #fdebec;
+  --color-cozy-lavender: #dfd4f5;
+  --color-cozy-butter: #f7e6b5;
+  --color-cozy-peach: #f7d7bf;
+  --color-cozy-cocoa: #4f3b31;
+  --color-cozy-cocoa-light: #7d6558;
+  --color-cozy-border: #634c3e;
+
+  --font-pixel: 'Silkscreen', ui-monospace, monospace;
+  --font-sans: 'Nunito', system-ui, -apple-system, sans-serif;
+  --font-hand: 'Caveat', cursive;
+
+  --shadow-cozy: 0 4px 0 rgba(79, 59, 49, 0.22), 0 10px 24px rgba(79, 59, 49, 0.14);
+  --shadow-cozy-sm: 0 2px 0 rgba(79, 59, 49, 0.2), 0 4px 10px rgba(79, 59, 49, 0.1);
+}
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  margin: 0;
+  min-height: 100dvh;
+  background-color: var(--color-cozy-sage);
+  color: var(--color-cozy-cocoa);
+  font-family: var(--font-sans);
+}
+
+/* Scrollbar suave */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(253, 250, 242, 0.45);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(99, 76, 62, 0.35);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(99, 76, 62, 0.55);
+}
